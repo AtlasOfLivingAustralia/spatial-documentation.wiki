@@ -1,4 +1,4 @@
-**Index**
+**Documentation**
 * [[Getting started|Home]]
 * [[ALA Spatial Portal|Ala-spatial-portal]]
  * [[Introduction|Introduction]]
@@ -17,6 +17,7 @@
  * [[layers database|layers-database]]
  * [[geoserver|geoserver]]
  * [[Geonetwork and ANZMET Lite|Geonetwork-and-anzmet-lite]]
+
 Additional Technical Information
  * [[External configuration|external-configuration]]
  * [[Backend Processes|Backend-processes]]
