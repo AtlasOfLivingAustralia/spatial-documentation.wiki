@@ -18,7 +18,7 @@
  * [[geoserver|geoserver]]
  * [[Geonetwork and ANZMET Lite|Geonetwork-and-anzmet-lite]]
 
-Additional Technical Information
+**Additional Technical Information**
  * [[External configuration|external-configuration]]
  * [[Backend Processes|Backend-processes]]
  * [[Spatial Layers webservices|Spatial-layers-webservices]]
