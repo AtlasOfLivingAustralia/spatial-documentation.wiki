@@ -1,5 +1,11 @@
 **Index**
-* [[Wiki home|Home]]
+* [[Getting started|Home]]
+* [[ALA Spatial Portal|Ala-spatial-portal]]
+ * [[Introduction|Introduction]]
+ * [[ALA Spatial Portal UI|Ala-spatial-portal-ui]]
+ * [[ALA Spatial Analysis Service|Ala-spatial-ayalysis-service]]
+ * [[ALA Spatial Layers Service|Ala-spatial-layers-service]]
+ * [[ALA Spatial Actions|Ala-spatial-actions]]
 * [[Requirements|Essential-tools-and-environmental-requirements]]
 * [[Installation|Installation]]
 * [[Software architecture|software-architecture]]
