@@ -1,5 +1,6 @@
 **Documentation**
-* [[Getting started|Home]]
+* [[Home|Home]]
+* [[Getting started|Getting-started]]
 * [[ALA Spatial Portal|Ala-spatial-portal]]
  * [[Introduction|Introduction]]
  * [[ALA Spatial Portal UI|Ala-spatial-portal-ui]]
