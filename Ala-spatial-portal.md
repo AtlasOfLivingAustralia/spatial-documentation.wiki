@@ -1,4 +1,4 @@
-<ref name="Introduction" />
+<ref name="#Introduction" />
 # Introduction
 
 The ALA Spatial Portal is made up of 4 web applications. These web applications are separated based on their task and utilise web services to communicate with each other when necessary. However, data is shared between each of the web application as necessary, so a pointer to a global storage is necessary.
