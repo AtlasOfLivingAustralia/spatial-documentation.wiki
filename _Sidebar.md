@@ -2,7 +2,7 @@
 * [[Home|Home]]
 * [[Getting started|Getting-started]]
 * [[ALA Spatial Portal|Ala-spatial-portal]]
- * [[Introduction|Introduction]]
+ * [[Introduction|Ala-spatial-portal#Introduction]]
  * [[ALA Spatial Portal UI|Ala-spatial-portal-ui]]
  * [[ALA Spatial Analysis Service|Ala-spatial-ayalysis-service]]
  * [[ALA Spatial Layers Service|Ala-spatial-layers-service]]
