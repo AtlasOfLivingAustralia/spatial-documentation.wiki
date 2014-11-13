@@ -4,7 +4,7 @@ About the configuration of Geoserver for the Spatial Portal.
 
 
 # Dependencies
-  * [layers database](wiki/SystemDocumentationLayersDB)
+  * [layers database](SystemDocumentationLayersDB)
 
 
 # Configuration
