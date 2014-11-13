@@ -36,6 +36,7 @@ For detailed information on the UI, various case studies for each of the analysi
 
 For more technical information and setting up the system in your local environment, please visit the  [webportal system documentation](wiki/SystemDocumentationWebportal) page.
 
+<a name="ALA Spatial Analysis Service"></a>
 ### ALA Spatial Analysis Service
 
 The Spatial Analysis Service accepts requests for various analysis and either provides the brains for the analysis or prepares data and forks off the request to external 3rd party packages for analysis and responds to the request with a response. It takes in data from a web request and utilises the layers available on the shared disk to massage the data as necessary and provide it for the analysis tools. It has a queuing mechanism, FIFO, and handles all necessary requests, provides estimates, etc.
@@ -46,6 +47,7 @@ Currently, there are two external packages that it forks off the requests too:
 
 For more technical information and setting up the system in your local environment, please visit the  [alaspatial system documentation](wiki/SystemDocumentationAlaspatial) page.
 
+<a name="ALA Spatial Layers Service"></a>
 ### ALA Spatial Layers Service
 
 The Layer Services provides access to various features related to environmental and contextual data. More specifically, you can browse all available layers, get metadata, search datasets and even gazetteer services. While these are provided as [HTML](http://spatial.ala.org.au/layers/) output, the main aim is to provide the information via [web services](http://spatial.ala.org.au/ws/).
@@ -56,6 +58,7 @@ The Layers Service heavily utilises the Layers-Store library which contains comm
 
 For more technical information and setting up the system in your local environment, please visit the  [layers-service system documentation](wiki/SystemDocumentationLayersService) page.
 
+<a name="ALA Spatial Actions"></a>
 ### ALA Spatial Actions
 
 The Actions web application purely provides an overview of how the Spatial Portal has been used. All actions from users are logged within the Actions package. Typically, an action is attached to a user, if they are actively logged into the ALA system. However, in the case of not being logged in, the action is tagged under generic user.
