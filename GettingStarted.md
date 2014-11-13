@@ -35,11 +35,11 @@ to your Java options
 
   * To manually install any required external jar files not available via maven, please follow these [instructions](http://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html)
 
-  * Install Geoserver and the REST module based on your environment. Please provide the username, password and base REST url for layers-service and alaspatial modules. The webportal module will require the base Geoserver WMS url. Some [geoserver configuration](wiki/SystemDocumentationGeoserver) is also required.
+  * Install Geoserver and the REST module based on your environment. Please provide the username, password and base REST url for layers-service and alaspatial modules. The webportal module will require the base Geoserver WMS url. Some [geoserver configuration](SystemDocumentationGeoserver) is also required.
 
-  * Setup the [local directories](wiki/SystemDocumentationLocalFiles).  For testing you can unpack [ala.tar.gz](http://alageospatialportal.googlecode.com/svn/trunk/database/ala.tar.gz) into /data/.
+  * Setup the [local directories](SystemDocumentationLocalFiles).  For testing you can unpack [ala.tar.gz](http://alageospatialportal.googlecode.com/svn/trunk/database/ala.tar.gz) into /data/.
 
-  * Setup a postgis database [layersdb](wiki/SystemDocumentationLayersDB).  A little test data can be loaded with [testdata.sql.gz](http://alageospatialportal.googlecode.com/svn/trunk/database/testdata.sql.gz).
+  * Setup a postgis database [layersdb](SystemDocumentationLayersDB).  A little test data can be loaded with [testdata.sql.gz](http://alageospatialportal.googlecode.com/svn/trunk/database/testdata.sql.gz).
 
 ### Spatial Portal
 
