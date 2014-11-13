@@ -167,7 +167,7 @@ object; uuid, name, description, layer uuid, field id, shape stats (e.g. extents
 
 - intersects a single point and one or more fields.
 
-**/intersect/batch?type="uuid" or "value"&fields=[id, ...]&points=[{lat, lng} , ... ](wiki/)&absences=true**  **_TODO_**
+**/intersect/batch?type="uuid" or "value"&fields=[id, ...]&points=[{lat, lng} , ... ]()&absences=true**  **_TODO_**
 
 - (default) type="value" return as x,y,value
 
