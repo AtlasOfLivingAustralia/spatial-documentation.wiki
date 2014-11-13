@@ -3,9 +3,8 @@
 |[[ExpertDistributionsLoadProcess]] |This page documents the load process for expert distributions |
 |[[SystemDocumentationAlaspatial]]|System Documentation alaspatial |
 |[[ContextualLoadShape]]|Outlines how to load a contextual layer from a shapefile. |
-|[[Getting-started]]|How to setup the ALA Spatial development environment and build the spatial apps |
-|[[System-documentation]]|High-level overview of system documentation. |
-|[[TableOfContents]]|Table of Contents |
+|[[GettingStarted]]|How to setup the ALA Spatial development environment and build the spatial apps |
+|[[SystemDocumentation]]|High-level overview of system documentation. |
 |[[LayerIngestionProcess]]|Start here when reading about the layer ingestion process |
 |[[ALASpatialPortal]]|An overview of the ALA Spatial Portal.|
 |[[SystemDocumentationWebportal]]|System Documentation for webportal. |
