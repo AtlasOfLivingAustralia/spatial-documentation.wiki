@@ -4,8 +4,8 @@ Web application providing services for contextual, environmental, distribution a
 
 
 # Dependencies
-  * [layers-store](wiki/SystemDocumentationLayersStore)
-  * [local files](wiki/SystemDocumentationLocalFiles)
+  * [layers-store](SystemDocumentationLayersStore)
+  * [local files](SystemDocumentationLocalFiles)
 
 
 # Configuration
