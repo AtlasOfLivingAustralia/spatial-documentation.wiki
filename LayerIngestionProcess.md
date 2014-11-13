@@ -73,8 +73,8 @@ The layer ingestion process differs depending on whether the layer is _environme
 
 The pages below go through the specifics of how to ingest environmental and contextual layers:
 
-  * [Environmental layer load process](wiki/EnvironmentalLayerLoadProcess)
-  * [Contextual layer load process](wiki/ContextualLayerLoadProcess)
+  * [Environmental layer load process](EnvironmentalLayerLoadProcess)
+  * [Contextual layer load process](ContextualLayerLoadProcess)
 
 # Deprecation of layers
 A newly ingested layer may supersede a existing layer. In this situation the old layer will need to be deprecated.
