@@ -2,18 +2,18 @@
 
 All layers that are ingested must have at least one associated entry in the "fields" database table. For environmental layers, the fields table entry simply provides additional information about the layer that is used within the spatial portal.
 
-For contextual layers, a fields table entry provides information that is used when objects are created for the contexutal layer. See [Object Creation](wiki/ContextualLoadShape#Objection_creation).
+For contextual layers, a fields table entry provides information that is used when objects are created for the contexutal layer. See [Object Creation](ContextualLoadShape#Objection_creation).
 
 The fields table has the following columns:
 
   * **name** - Name of the layer. Should match the displayname from the layers table
   * **id** - Id of the layer. Should start with 'cl' for contextual layers and 'el' for environmental layers
   * **desc** - Description of the layer
-  * **type** - Type of the layer. In general, this will be 'c' for contextual layers and 'e' for environmental layers. However for contextual layers ingested using the [GridClassBuilder](wiki/ContextualLoadGridClassBuilder) there will be two fields table entries, the first with type 'a' for the classes, and the second with type 'b' for the individual objects
+  * **type** - Type of the layer. In general, this will be 'c' for contextual layers and 'e' for environmental layers. However for contextual layers ingested using the [GridClassBuilder](ContextualLoadGridClassBuilder) there will be two fields table entries, the first with type 'a' for the classes, and the second with type 'b' for the individual objects
   * **spid** - The id for the layer as used in the layers table
-  * **sid** - The the postgis column to use for the id when generating objects. See [Object Creation](wiki/ContextualLoadShape#Object_creation). Only applicable for contextual layers
-  * **sname** - The the postgis column to use for the name when generating objects. See [Object Creation](wiki/ContextualLoadShape#Object_creation). Only applicable for contextual layers
-  * **sdesc** -The the postgis column to use for the description when generating objects. See [Object Creation](wiki/ContextualLoadShape#Object_creation). Only applicable for contextual layers
+  * **sid** - The the postgis column to use for the id when generating objects. See [Object Creation](ContextualLoadShape#Object_creation). Only applicable for contextual layers
+  * **sname** - The the postgis column to use for the name when generating objects. See [Object Creation](ContextualLoadShape#Object_creation). Only applicable for contextual layers
+  * **sdesc** -The the postgis column to use for the description when generating objects. See [Object Creation](ContextualLoadShape#Object_creation). Only applicable for contextual layers
   * **indb** - true if the layer/field entry should be included for sampling in the biocache
   * **enabled** - True if the field should be enabled
   * **last\_update** - The date on which the entry was last updated
@@ -25,7 +25,7 @@ The fields table has the following columns:
   * **addtomap** - True if this layer should be available for display in the spatial portal. If false, it will not be visible, but will still be accessible via the web services.
 
 ## Editing fields table entries
-The tools in the layer-ingestion project will create a single entry in the fields table for a layer by default (or two for a contextual layer ingested using the [GridClassBuilder](wiki/ContextualLoadGridClassBuilder)).
+The tools in the layer-ingestion project will create a single entry in the fields table for a layer by default (or two for a contextual layer ingested using the [GridClassBuilder](ContextualLoadGridClassBuilder)).
 
 You may wish to edit the generated fields table entries, or create additional ones (see below).
 
@@ -40,6 +40,6 @@ Things to remember when creating additional fields table entries for a contexuta
   * defaultlayer should be true for only 1 entry.
   * the sid/sname/sdesc combination needs to be different for each entry
 
-After creating additional fields table entries, it is necessary to re-run the ContextualObjectCreator tool. See [Creating a contextual layer from an ESRI shapefile](wiki/ContextualLoadShape).
+After creating additional fields table entries, it is necessary to re-run the ContextualObjectCreator tool. See [Creating a contextual layer from an ESRI shapefile](ContextualLoadShape).
 
-**NOTE** - It is not possible to create additional fields table entries for layers ingested using the [GridClassBuilder](wiki/ContextualLoadGridClassBuilder).
+**NOTE** - It is not possible to create additional fields table entries for layers ingested using the [GridClassBuilder](ContextualLoadGridClassBuilder).
