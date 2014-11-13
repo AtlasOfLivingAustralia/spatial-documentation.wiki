@@ -178,7 +178,7 @@ The scripts pulls data generated from the biocache-store via the "endemism data"
 The layer is generated for the entire globe (latitude -90 to 90, longitude -180 to 180) Layer data is output in both ESRI ASCII grid format (.asc) and in DIVA grid format (.gri/.grd). -9999 is used as the no data value.
 
 ## Interlayer Association Distances
-This is run as part of the [Backend processes](wiki/BackendProcesses).
+This is run as part of the [Backend processes](BackendProcesses).
 
 Environmental layers distances between each other are measured for the webportal layer list traffic lights and a single association matrix.
 
