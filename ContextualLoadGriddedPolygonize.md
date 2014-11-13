@@ -5,7 +5,7 @@ This process currently does not work because gdal\_polygonize currently does not
 
 The layer-ingestion project contains a script named contextual\_load\_gridded\_polygonize.sh which will load a layer from raw .adf data by using the gdal\_polygonize utility to first convert the .adf data to an ESRI shapefile  format.
 
-Aside from the initial step to convert the .adf data to an ESRI shapefile, the process used in this script is identical to that used when [Creating a contextual layer from an ESRI shapefile](wiki/ContextualLoadShape).
+Aside from the initial step to convert the .adf data to an ESRI shapefile, the process used in this script is identical to that used when [Creating a contextual layer from an ESRI shapefile](ContextualLoadShape).
 
 Like all other scripts, there are some variables at the top of the script file that need to be modified for each layer being ingested. These are:
 
@@ -13,13 +13,13 @@ Like all other scripts, there are some variables at the top of the script file t
   * The layer id (numeric)
   * The short name for the layer
   * The display name of the layer
-  * The field id used to generate objects (see [Object creation](wiki/ContextualLoadShape#Object_creation))
-  * The field name used to generate objects (see [Object creation](wiki/ContextualLoadShape#Object_creation))
-  * The field description used to generate objects (see [Object creation](wiki/ContextualLoadShape#Object_creation))
+  * The field id used to generate objects (see [Object creation](ContextualLoadShape#Object_creation))
+  * The field name used to generate objects (see [Object creation](ContextualLoadShape#Object_creation))
+  * The field description used to generate objects (see [Object creation](ContextualLoadShape#Object_creation))
   * Name search value - true if objects created from the fields table entry for the layer should be searchable by name.
-  * Intersect value - true if the layer should be tabulated using the [TabulationGenerator tool](wiki/ContextualLayerLoadProcess#3._Run_TabulationGenerator_java_tool)
-  * The derived column JSON file (see [Defining derived columns using JSON](wiki/ContextualLoadShape#Defining_derived_columns_using_JSON))
-  * The sld legend file (see [Defining an sld](wiki/ContextualLoadShape#Defining_an_sld))
+  * Intersect value - true if the layer should be tabulated using the [TabulationGenerator tool](ContextualLayerLoadProcess#3._Run_TabulationGenerator_java_tool)
+  * The derived column JSON file (see [Defining derived columns using JSON](ContextualLoadShape#Defining_derived_columns_using_JSON))
+  * The sld legend file (see [Defining an sld](ContextualLoadShape#Defining_an_sld))
 
 ```
 export ADF_HEADER_FILE="/data/ala/data/layers/raw/newlayer/hdr.adf"
@@ -35,7 +35,7 @@ export DERIVED_COLUMNS_FILE="/data/ala/data/layers/raw/newlayer/newlayer_derived
 export LEGEND_FILE="/data/ala/data/layers/raw/newlayer/newlayer.sld
 ```
 
-Note that the contextual\_load\_gridded\_polygonize.sh script by default uses a json file to create derived columns (see [Defining derived columns using JSON](wiki/ContextualLoadShape#Defining_derived_columns_using_JSON)) and an sld to create a custom legend (see [Defining an sld](wiki/ContextualLoadShape#Defining_an_sld)). Typically you will need to do both of these when creating a contextual from gridded data by polygonizing because:
+Note that the contextual\_load\_gridded\_polygonize.sh script by default uses a json file to create derived columns (see [Defining derived columns using JSON](ContextualLoadShape#Defining_derived_columns_using_JSON)) and an sld to create a custom legend (see [Defining an sld](ContextualLoadShape#Defining_an_sld)). Typically you will need to do both of these when creating a contextual from gridded data by polygonizing because:
 
   * The gridded data typically contains numeric that must be mapped to textual labels
   * The gridded data typically gets converted to polygons that we will want to display as _classes_ (for example the layer "Geomorphology of the Australian Margin and adjacent seafloor" has a set of polygons that represent reefs, a set that represent basins, etc.)
