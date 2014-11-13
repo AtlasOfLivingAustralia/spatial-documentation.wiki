@@ -2,7 +2,7 @@
 * [[Home|Home]]
 * [[Getting started|Getting-started]]
 * [[ALA Spatial Portal|Ala-spatial-portal]]
- * <a href="https://github.com/linaizhong/alageospatialportal/wiki/Ala-spatial-portal#Introduction">Introduction</a>
+ * <a href="https://github.com/linaizhong/alageospatialportal/wiki/Ala-spatial-portal#ALA Spatial Portal UI">Introduction</a>
  * [[Introduction|Ala-spatial-portal#Introduction]]
  * [[ALA Spatial Portal UI|Ala-spatial-portal#ALA Spatial Portal UI]]
  * [[ALA Spatial Analysis Service|Ala-spatial-portal#ALA Spatial Analysis Service]]
