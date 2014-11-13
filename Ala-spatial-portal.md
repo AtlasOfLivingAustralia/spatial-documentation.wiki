@@ -1,3 +1,4 @@
+<a name="Introduction"></a>
 # Introduction
 
 The ALA Spatial Portal is made up of 4 web applications. These web applications are separated based on their task and utilise web services to communicate with each other when necessary. However, data is shared between each of the web application as necessary, so a pointer to a global storage is necessary.
@@ -22,7 +23,7 @@ The SP uses a standard release of Geoserver to serve environmental, contextual a
 
 
 # Details
-
+<a name="ALA Spatial Portal UI"></a>
 ### ALA Spatial Portal UI
 
 The Spatial Portal UI is what an end user interacts with to map and analyse biodiversity data along with any environmental, contextual or gazetteer information. It was initially based on IMOS Webportal code, but has been heavily modified to fit the requirements of the Atlas. ZK was chosen as the main framework used to build the UI and help with the browser-server interaction, essentially doing the main UI scaffolding.
