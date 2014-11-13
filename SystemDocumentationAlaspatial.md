@@ -6,10 +6,10 @@ Contains classification and density layer functions.
 
 
 # Dependencies
-  * [layers-store](wiki/SystemDocumentationLayersStore)
-  * [geoserver](wiki/SystemDocumentationGeoserver)
+  * [layers-store](SystemDocumentationLayersStore)
+  * [geoserver](SystemDocumentationGeoserver)
   * biocache-service
-  * [local files](wiki/SystemDocumentationLocalFiles)
+  * [local files](SystemDocumentationLocalFiles)
   * gdal
   * imagemagick
 
