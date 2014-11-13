@@ -4,7 +4,7 @@
 |[[SystemDocumentationAlaspatial]]|System Documentation alaspatial |
 |[[ContextualLoadShape]]|Outlines how to load a contextual layer from a shapefile. |
 |[[Getting-started]]|How to setup the ALA Spatial development environment and build the spatial apps |
-|[[SystemDocumentation]]|High-level overview of system documentation. |
+|[[System-documentation]]|High-level overview of system documentation. |
 |[[TableOfContents]]|Table of Contents |
 |[[LayerIngestionProcess]]|Start here when reading about the layer ingestion process |
 |[[ALASpatialPortal]]|An overview of the ALA Spatial Portal.|
