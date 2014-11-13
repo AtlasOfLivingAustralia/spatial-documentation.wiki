@@ -4,7 +4,7 @@ The layer-ingestion project contains a script named contextual\_load\_GridClassB
 
 This ingestion method should be used when:
   * The dataset contains _classes_ of spatial areas, e.g. reefs, basins and shelves in the "Geomorphology of the Australian seafloor" dataset.
-  * it is not feasible to [polygonize](wiki/ContextualLoadGriddedPolygonize) gridded data due to the size of the dataset.
+  * it is not feasible to [polygonize](ContextualLoadGriddedPolygonize) gridded data due to the size of the dataset.
 
   * The layer id (numeric)
   * The short name for the layer
@@ -29,7 +29,7 @@ The contextual\_load\_GridClassBuilder.sh script does the following things:
   1. Creates database entries for the layer using the ContextualFromGridDatabaseLoader. Note that this tool creates two fields table entries for the layer - one for the classes, and one for the individual objects.
   1. Creates the layer in geoserver using the GeotiffGeoserverLoader.
 
-**NOTE:** You may wish to edit the fields table entries generated as part of this process. See [ContextualLayerLoadProcess#3.\_Edit\_and\_or\_add\_fields\_table\_entries](wiki/ContextualLayerLoadProcess#3._Edit_and_or_add_fields_table_entries)
+**NOTE:** You may wish to edit the fields table entries generated as part of this process. See [ContextualLayerLoadProcess#3.\_Edit\_and\_or\_add\_fields\_table\_entries](ContextualLayerLoadProcess#3._Edit_and_or_add_fields_table_entries)
 
 ## The classes mapping file
 The classes mapping file is a simple mapping of the numeric class ids from the raw dataset to the name of the class. Each line should have the format _class id_ = _class name_. Here is an example:
@@ -59,6 +59,6 @@ The classes mapping file is a simple mapping of the numeric class ids from the r
 ```
 
 ## The GridClassBuilder tool
-The GridClassBuilder tool reads the supplied classes mapping file. It then creates a set of files for each class. These files contain the data that would otherwise be stored in the "objects" database table (see [Object creation](wiki/ContextualLoadShape#Object_creation)). Instead, this data is read off disk which is why this ingestion method is appropriate for particularly large datasets.
+The GridClassBuilder tool reads the supplied classes mapping file. It then creates a set of files for each class. These files contain the data that would otherwise be stored in the "objects" database table (see [Object creation](ContextualLoadShape#Object_creation)). Instead, this data is read off disk which is why this ingestion method is appropriate for particularly large datasets.
 
 The generated diva dataset contains numeric values for individual polygons instead of for classes. This is done to allow individual polygons to be selected in the web portal and rendered with consistent performance.
