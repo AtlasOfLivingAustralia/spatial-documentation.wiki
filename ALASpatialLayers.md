@@ -23,7 +23,7 @@ http://spatial.ala.org.au/layers/?q=cars  - example search
 You can use a WMS client such as uDig or OpenLayers to connect and render layers from geoserver.
 
 # Species Data
-Species data does not correlate directly with layers stored in geoserver, instead the WMS layers are generated dynamically from a spatial index. Example usage and documentation is available at [SimpleWMSExample](wiki/SimpleWMSExample).
+Species data does not correlate directly with layers stored in geoserver, instead the WMS layers are generated dynamically from a spatial index. Example usage and documentation is available at [SimpleWMSExample](SimpleWMSExample).
 
 # Analysis Layers
 Note that layers starting with **species or _aloc_** are layers generated as part of user created prediction and classification.
