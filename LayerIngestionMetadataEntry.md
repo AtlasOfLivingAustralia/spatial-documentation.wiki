@@ -1,13 +1,13 @@
 # Layer metadata entry
 
-The tools provided in the [layer-ingestion](wiki/LayerIngestionProcess#Layer_ingestion_tools) project generate skeleton metadata records for newly loaded layers. These records need to be fleshed out.
+The tools provided in the [layer-ingestion](LayerIngestionProcess#Layer_ingestion_tools) project generate skeleton metadata records for newly loaded layers. These records need to be fleshed out.
 This can be done using the layer table edit tool: http://spatial-dev.ala.org.au/ws/admin/layers.
 
 Check all existing values. The following values will need to be added:
 
   * Source - organisation from which the data was sourced
   * Notes - notes on the layer
-  * metadata path - a link to the official metadata record for the spatial data. May be an external URL, or may be a reference to a record in the local Geonetwork instance. See [Geonetwork and ANZMET Lite](wiki/GeonetworkAndAnzmet). Use paths relative to _COMMON\_GEONETWORK\_URL_.
+  * metadata path - a link to the official metadata record for the spatial data. May be an external URL, or may be a reference to a record in the local Geonetwork instance. See [Geonetwork and ANZMET Lite](GeonetworkAndAnzmet). Use paths relative to _COMMON\_GEONETWORK\_URL_.
   * Classification 1 and Classification 2 text (check for similar layers using http://spatial-dev.ala.org.au/layers)
   * mddatest - Date on which the metadata entry for the layer was created
   * citation\_date - date on which the source organisation created/last updated the dataset
