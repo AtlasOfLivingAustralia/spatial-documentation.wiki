@@ -4,24 +4,24 @@ Environmental layers are typically created from raw .adf, .bil or DIVA grid data
 
 The pages below describe the steps to follow in handling each format. The steps described in those pages should be carried out on the development server.
 
-[Creating an environmental layer from ESRI Grid format (.adf) data](wiki/EnvironmentalLoadAdf)
+[Creating an environmental layer from ESRI Grid format (.adf) data](EnvironmentalLoadAdf)
 
-[Creating an environmental layer from .bil data](wiki/EnvironmentalLoadBil)
+[Creating an environmental layer from .bil data](EnvironmentalLoadBil)
 
-[Creating an environmental layer from DIVA grid data](wiki/EnvironmentalLoadDiva)
+[Creating an environmental layer from DIVA grid data](EnvironmentalLoadDiva)
 
 Data for envrionmental layers may be received in other formats. The processes describe above should be able to be adapted to handle other formats.
 
 # 2. Entry of metadata
-See [Layer Ingestion Metadata Entry](wiki/LayerIngestionMetadataEntry)
+See [Layer Ingestion Metadata Entry](LayerIngestionMetadataEntry)
 
 # 3. Testing part 1
-Do a quick test on the development server to ensure that the layer data has been loaded correctly. Complete steps 1 and 2 from [Testing](wiki/#7._Testing) below.
+Do a quick test on the development server to ensure that the layer data has been loaded correctly. Complete steps 1 and 2 from [Testing](#7._Testing) below.
 
 # 4. Migration of layer to production server
 Once a layer has been loaded on the development server and tested there, it is ready to be migrated to the production server.
 
-The [layer-ingestion](wiki/LayerIngestionProcess#Layer_ingestion_tools) project contains a script named migrate\_environmental.sh. This script does the following to migrate an environmental layer from the development server to the production server:
+The [layer-ingestion](LayerIngestionProcess#Layer_ingestion_tools) project contains a script named migrate\_environmental.sh. This script does the following to migrate an environmental layer from the development server to the production server:
   * Copies diva and geotiff files
   * Copies database entries
   * Creates identical record for the layer in the production instance of geoserver.
@@ -39,12 +39,12 @@ The script should be run on the **production** server.
 # 5. Background processing of layer
 Once a layer has been migrated to the production server, some additional processing needs to be done before it can be considered fully ingested. This processing has to be done on the production server due to its heavy memory requirements. Note that the outputs of the script as discussed below should be copied back to the dev server to permit certain SP operations to be used on the dev server.
 
-The [layer-ingestion](wiki/LayerIngestionProcess#Layer_ingestion_tools) project contains a script named environmental\_background\_processing.sh.
+The [layer-ingestion](LayerIngestionProcess#Layer_ingestion_tools) project contains a script named environmental\_background\_processing.sh.
 
 Running this script will do all the required work. The work that is does is described below:
 
 ## 1. Generate layer thumbnails
-See [BackendProcesses#Layer\_thumbnails](wiki/BackendProcesses#Layer_thumbnails). This will generate a .jpg thumbmail for each new layer at /data/ala/runtime/output/layerthumbs.
+See [BackendProcesses#Layer\_thumbnails](BackendProcesses#Layer_thumbnails). This will generate a .jpg thumbmail for each new layer at /data/ala/runtime/output/layerthumbs.
 
 ## 2. Run GridCacheBuilder java tool
 
