@@ -4,16 +4,16 @@ This is the main interface of the Spatial Portal with map and mapping functions.
 
 
 # Dependencies
-  * [layers-service](wiki/SystemDocumentationLayersService)
-  * [alaspatial](wiki/SystemDocumentationAlaspatial)
-  * [geoserver](wiki/SystemDocumentationGeoserver)
-  * [actions](wiki/SystemDocumentationActions)
+  * [layers-service](SystemDocumentationLayersService)
+  * [alaspatial](SystemDocumentationAlaspatial)
+  * [geoserver](SystemDocumentationGeoserver)
+  * [actions](SystemDocumentationActions)
   * BIE
   * biocache-service
   * wkhtmltoimage
   * zk-rangeslider
   * webportal\_config
-  * [local files](wiki/SystemDocumentationLocalFiles)
+  * [local files](SystemDocumentationLocalFiles)
 
 
 # Configuration
