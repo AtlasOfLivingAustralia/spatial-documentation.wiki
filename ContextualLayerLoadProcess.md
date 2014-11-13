@@ -1,30 +1,30 @@
 # 1. Create layer from raw data
 
-Contextual layers are typically created from ESRI shape files. See [Creating a contextual layer from an ESRI shapefile](wiki/ContextualLoadShape)
+Contextual layers are typically created from ESRI shape files. See [Creating a contextual layer from an ESRI shapefile](ContextualLoadShape)
 
-In some cases, a contextual layer may need to be created from gridded (raster) data. In many cases, the dataset can simply be converted into a shapefile by _polygonizing_ - see [Creating a contextual layer from gridded data by polygonizing](wiki/ContextualLoadGriddedPolygonize)
+In some cases, a contextual layer may need to be created from gridded (raster) data. In many cases, the dataset can simply be converted into a shapefile by _polygonizing_ - see [Creating a contextual layer from gridded data by polygonizing](ContextualLoadGriddedPolygonize)
 
-A gridded dataset may be sufficiently large that polygonizing is not feasible. In this situation, A contextual layer can be created using the [GridClassBuilder](https://code.google.com/p/alageospatialportal/source/browse/trunk/layers-store/src/main/java/org/ala/layers/grid/GridClassBuilder.java) tool. See [Creating a contextual layer from gridded data using the GridClassBuilder tool](wiki/ContextualLoadGridClassBuilder).
+A gridded dataset may be sufficiently large that polygonizing is not feasible. In this situation, A contextual layer can be created using the [GridClassBuilder](https://code.google.com/p/alageospatialportal/source/browse/trunk/layers-store/src/main/java/org/ala/layers/grid/GridClassBuilder.java) tool. See [Creating a contextual layer from gridded data using the GridClassBuilder tool](ContextualLoadGridClassBuilder).
 
 # 2. Entry of metadata
-See [Layer Ingestion Metadata Entry](wiki/LayerIngestionMetadataEntry)
+See [Layer Ingestion Metadata Entry](LayerIngestionMetadataEntry)
 
 # 3. Edit and or add fields table entries
-If the layer was loaded using the [GridClassBuilder tool](wiki/ContextualLoadGridClassBuilder), You may want to edit the fields table entries created by the tools. Specifically, if you wish for the layer to be _tabulated_ you will need to set the _intersect_ value in its field table entry to true. A layer should be tabulated if the layer contains multiple polygons with a reasonable spatial extent. If you wish the objects generated from the fields table entry to be searchable via name search, set the _namesearch_ value to true.
+If the layer was loaded using the [GridClassBuilder tool](ContextualLoadGridClassBuilder), You may want to edit the fields table entries created by the tools. Specifically, if you wish for the layer to be _tabulated_ you will need to set the _intersect_ value in its field table entry to true. A layer should be tabulated if the layer contains multiple polygons with a reasonable spatial extent. If you wish the objects generated from the fields table entry to be searchable via name search, set the _namesearch_ value to true.
 
-Note that the values of intersect and namesearch are supplied as arguments for the other load methods - [shapefile](wiki/ContextualLoadShape) and [polygonizing](wiki/ContextualLoadGriddedPolygonize)
+Note that the values of intersect and namesearch are supplied as arguments for the other load methods - [shapefile](ContextualLoadShape) and [polygonizing](ContextualLoadGriddedPolygonize)
 
 You may also wish to create additional fields table entries.
 
-See [Fields table entries](wiki/FieldsTableEntries).
+See [Fields table entries](FieldsTableEntries).
 
 # 4. Testing part 1
-Do a quick test on the development server to ensure that the layer data has been loaded correctly. Complete steps 1 and 2 from [Testing](wiki/#8._Testing) below.
+Do a quick test on the development server to ensure that the layer data has been loaded correctly. Complete steps 1 and 2 from [Testing](#8._Testing) below.
 
 # 5. Migration of layer to production server
 Once a layer has been loaded on the development server and tested there, it is ready to be migrated to the production server.
 
-The [layer-ingestion](wiki/LayerIngestionProcess#Layer_ingestion_tools) project contains a scripts to assist with this. You will need a different script depending on which method was used to create the layer from raw data.
+The [layer-ingestion](LayerIngestionProcess#Layer_ingestion_tools) project contains a scripts to assist with this. You will need a different script depending on which method was used to create the layer from raw data.
 
 For contextual layers created from shapefiles, or from gridded data by polygonizing, use one of two scripts. Use migrate\_contextual\_shapefile\_with\_sld.sh if a custom sld legend was created for the layer. Otherwise, use migrate\_contextual\_shapefile.sh
 
@@ -56,7 +56,7 @@ No script currently exists to automate the migration of a layer created using th
 
 Once a layer has been migrated to the production server, some additional processing needs to be done before it can be considered fully ingested. This processing has to be done on the production server due to its heavy memory requirements.
 
-The [layer-ingestion](wiki/LayerIngestionProcess#Layer_ingestion_tools) project contains a script named contextual\_background\_processing.sh.
+The [layer-ingestion](LayerIngestionProcess#Layer_ingestion_tools) project contains a script named contextual\_background\_processing.sh.
 
 Note that step 3 only needs to be performed if the layer needs to be tabulated. If that is not the case, simply comment out the relevant lines of the script.
 
@@ -67,13 +67,13 @@ export PATH_TO_RECORDS_CSV="/data/ala/data/layers/process/density/built_120523/_
 ```
 
 ## 1. Generate layer thumbnails
-See [BackendProcesses#Layer\_thumbnails](wiki/BackendProcesses#Layer_thumbnails). This will generate a .jpg thumbmail for each new layer at /data/ala/runtime/output/layerthumbs.
+See [BackendProcesses#Layer\_thumbnails](BackendProcesses#Layer_thumbnails). This will generate a .jpg thumbmail for each new layer at /data/ala/runtime/output/layerthumbs.
 
 ## 2. Run AnalysisLayerUtil java tool
 This tool sets layers up for analysis. Run it with the argument "auto" and the JVM argument -DANALYSIS\_RESOLUTIONS=0.5,0.01. This tool creates diva grid files for each layer in subdirectories of /data/ala/data/layers/analysis. All analysis grid files are created with the same origin and grid size, which permits analysis to be done.
 
 ## 3. Run TabulationGenerator java tool
-See [BackendProcesses#Tabulation](wiki/BackendProcesses#Tabulation). This tool generates tabulations for pairs of contextual layers.
+See [BackendProcesses#Tabulation](BackendProcesses#Tabulation). This tool generates tabulations for pairs of contextual layers.
 
 This tool is broken up into a number of steps. A command line argument passed to the tool is used to indicate which step should be run. The steps should be run in this order:
 
@@ -83,7 +83,7 @@ This tool is broken up into a number of steps. A command line argument passed to
   * Step 6 - Same as Step 5, for large grid files for which the process followed in Step 5 would take too long. Outputs a number of .sql files. The SQL in these files then get executed against the database. Requires the latest longitude, latitude and lsid dump file as an additional command line argument (see below).
   * Step 4 - Calculates and fills in the area values for the tabulations table.
 
-Check the output of the TabulationGenerator for error messages. In addition, go to http://spatial.ala.org.au/ws/tabulations and check the html for species and area for any newly tabulated layers. If you receive a 404 message, or the tabulated output contains zeros when it shouldn't, something has gone wrong with the tabulation. One possible cause for such a problem is that the postgis table and shapefile for the layer in question are mismatched. See [below](wiki/ContextualLayerLoadProcess#Mismatched_postgis_table_and_shape_file) for details.
+Check the output of the TabulationGenerator for error messages. In addition, go to http://spatial.ala.org.au/ws/tabulations and check the html for species and area for any newly tabulated layers. If you receive a 404 message, or the tabulated output contains zeros when it shouldn't, something has gone wrong with the tabulation. One possible cause for such a problem is that the postgis table and shapefile for the layer in question are mismatched. See [below](ContextualLayerLoadProcess#Mismatched_postgis_table_and_shape_file) for details.
 
 ### The longitude, latitude and lsid dump file
 This information is extracted weekly from the biocache via a cron job which runs the script /data/ala/data/layers/process/density\_layers.sh. The cron job is run on the production server. Each time the cron job is run, a subdirectory named built` _ ` + _date_ is created under /data/ala/data/layers/process/density on the production server. The longitude, latitude and lsid dump file is located in this subdirectory, in a file named ` _ `records.csv.
@@ -146,4 +146,4 @@ Badly formed polygons that are causing problems during tabulation need to be fix
 ## Mismatched postgis table and shape file
 If the postgis table and shape file for a layer do not contain identical data, problems will occur when generating tabulations for the layer. A mismatch may occur if additional columns are added to the postgis table, or if the data in the postgis table is modified in some way. To fix this problem, a new shapefile needs to be generated from the postgis table using pgsql2shp.
 
-In addition, note that if the gid column is used as the sid, sname or sdescription for one of the layers fields table entries, a shape file will need to be generated using pgsql2shp pgsql2shp must be run with the "-r" flag. This is because the gid values are generated and are not stored in the shapefile by default. See [Object Creation](wiki/ContextualLoadShape#Object_creation).
+In addition, note that if the gid column is used as the sid, sname or sdescription for one of the layers fields table entries, a shape file will need to be generated using pgsql2shp pgsql2shp must be run with the "-r" flag. This is because the gid values are generated and are not stored in the shapefile by default. See [Object Creation](ContextualLoadShape#Object_creation).
