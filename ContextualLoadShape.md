@@ -8,7 +8,7 @@ The layer-ingestion project contains a script named contextual\_load\_shapefile.
   * The field name used to generate objects (see below)
   * The field description used to generate objects (see below)
   * Name search value - true if objects created from the fields table entry for the layer should be searchable by name.
-  * Intersect value - true if the layer should be tabulated using the [TabulationGenerator tool](wiki/ContextualLayerLoadProcess#3._Run_TabulationGenerator_java_tool)
+  * Intersect value - true if the layer should be tabulated using the [TabulationGenerator tool](ContextualLayerLoadProcess#3._Run_TabulationGenerator_java_tool)
 ```
 export SHAPEFILE="/data/ala/data/layers/raw/newlayer/newlayer.shp"
 
