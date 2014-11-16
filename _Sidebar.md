@@ -3,11 +3,10 @@
 * [[Getting started|GettingStarted]]
 * [[ALA Spatial Portal|ALASpatialPortal]]
  * [[Introduction|ALASpatialPortal#Introduction]]
- * <a href="https://github.com/linaizhong/alageospatialportal/wiki/ALASpatialPortal#Introduction">Introduction</a>
- * <a href="https://github.com/linaizhong/alageospatialportal/wiki/ALASpatialPortal#ALA Spatial Portal UI">ALA Spatial Portal UI</a>
- * <a href="https://github.com/linaizhong/alageospatialportal/wiki/ALASpatialPortal#ALA Spatial Analysis Service">ALA Spatial Analysis Service</a>
- * <a href="https://github.com/linaizhong/alageospatialportal/wiki/ALASpatialPortal#ALA Spatial Layers Service">ALA Spatial Layers Service</a>
- * <a href="https://github.com/linaizhong/alageospatialportal/wiki/ALASpatialPortal#ALA Spatial Actions">ALA Spatial Actions</a>
+ * [[ALA Spatial Portal UI|ALASpatialPortal#ALA Spatial Portal UI]]
+ * [[ALA Spatial Analysis Service|ALASpatialPortal#ALA Spatial Analysis Service]]
+ * [[ALA Spatial Layers Service|ALASpatialPortal#ALA Spatial Layers Service]]
+ * [[ALA Spatial Actions|ALASpatialPortal#ALA Spatial Actions]]
 * [[Production Environment|ProductionEnvironment]]
 * [[Testing Sequence|SystemTesting]]
 * [[System documentation|SystemDocumentation]]
