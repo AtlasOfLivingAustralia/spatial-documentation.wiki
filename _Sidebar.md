@@ -1,4 +1,5 @@
 **Documentation**
+* [[_TOC_]]
 * [[Getting started|GettingStarted]]
 * [[ALA Spatial Portal|ALASpatialPortal]]
  * [[Introduction|ALASpatialPortal#Introduction]]
