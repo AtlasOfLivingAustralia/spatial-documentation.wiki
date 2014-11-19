@@ -30,4 +30,4 @@ About the configuration of Geoserver for the Spatial Portal.
     * bounds: -180, -90, 180, 90
     * style: distributions\_style
 
-All layers are added to the database as part of the [Backend processes](wiki/BackendProcesses).
+All layers are added to the database as part of the [Backend processes](BackendProcesses).
