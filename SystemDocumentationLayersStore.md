@@ -11,6 +11,7 @@ Utils operate on local files and Postgres/PostGIS.
   * [gdal](SystemDocumentation)
   * [local files](SystemDocumentationLocalFiles)
   * [layers database](SystemDocumentationLayersDB)
+  * [layer ingestion](https://github.com/AtlasOfLivingAustralia/layer-ingestion/wiki/Modifying-layer-styling-in-GeoServer)
 
 
 # Configuration
