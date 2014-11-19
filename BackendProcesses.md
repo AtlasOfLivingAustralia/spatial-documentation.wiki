@@ -16,7 +16,7 @@ The Spatial Portal relies heavily on each of its components which in-turn rely o
   * [Checklists load process](ChecklistsLoadProcess)
 
 ## Auto generation of species richness, occurrence density and endemism layers
-See [SystemDocumentationAlaspatial](wiki/SystemDocumentationAlaspatial) for a discussion of the species richness, occurrence density and endemism layers.
+See [SystemDocumentationAlaspatial](SystemDocumentationAlaspatial) for a discussion of the species richness, occurrence density and endemism layers.
 
 ## Tabulation
 
