@@ -6,6 +6,7 @@ Web application providing services for contextual, environmental, distribution a
 # Dependencies
   * [layers-store](SystemDocumentationLayersStore)
   * [local files](SystemDocumentationLocalFiles)
+  * [layer ingestion](https://github.com/AtlasOfLivingAustralia/layer-ingestion/wiki/Modifying-layer-styling-in-GeoServer)
 
 
 # Configuration
