@@ -56,7 +56,7 @@ Another main feature of the Layers Services is the [Tabulation](http://spatial.a
 
 The Layers Service heavily utilises the Layers-Store library which contains common utilities to be used across various ALA Spatial applications.
 
-For more technical information and setting up the system in your local environment, please visit the  [layers-service system documentation](wiki/SystemDocumentationLayersService) page.
+For more technical information and setting up the system in your local environment, please visit the  [layers-service system documentation](SystemDocumentationLayersService) page.
 
 <a name="ALASpatialActions"></a>
 ### ALA Spatial Actions
