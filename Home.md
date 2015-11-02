@@ -1,3 +1,8 @@
+# Architecture
+
+![Spatial portal architecture](https://raw.githubusercontent.com/AtlasOfLivingAustralia/spatial-documentation/master/Architecture.jpg)
+
+
 # Quick links
 
  * [How to setup the ALA Spatial development environment and build the spatial apps](GettingStarted)
